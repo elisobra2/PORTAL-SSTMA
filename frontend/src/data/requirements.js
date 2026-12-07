@@ -1,0 +1,22 @@
+export const REQUIREMENTS_2026 = [
+  'Acta de instalación del Comité o Supervisor de SST',
+  'Certificado de aptitud médico ocupacional (CAMO)',
+  'Checklist requisitos de SST para contratistas',
+  'Declaración de cumplimiento de requisitos de SST',
+  'Evidencias de auditorías del proceso de homologación',
+  'Ficha técnica de EPP básicos de alto riesgo',
+  'Formato de inspección de equipos de protección personal',
+  'Hoja de vida de responsables de SST',
+  'IPERC',
+  'Lineamientos, procedimientos o políticas internas',
+  'Matriz de equipos de protección personal',
+  'Plan anual de SST',
+  'Plan de respuesta en caso de emergencia',
+  'Programa anual de capacitaciones de SST',
+  'Programa anual de SST',
+  'Registro de capacitaciones en temas básicos de SST',
+  'Registro de entrega de EPP',
+  'Registro de inducción de SST por la empresa contratista',
+  'Seguro complementario de trabajo de riesgo (SCTR)',
+  'Seguro de vida ley'
+];
